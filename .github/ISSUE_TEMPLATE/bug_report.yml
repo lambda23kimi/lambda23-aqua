@@ -1,0 +1,26 @@
+name: Bug report
+description: Something looks broken
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What looks wrong, and where (note, sidebar, settings, mobile…)?
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Appearance
+      options: [Blue light, Blue dark, Graphite light, Graphite dark]
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Obsidian version, theme version, OS / device
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: A screenshot helps a lot.

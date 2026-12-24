@@ -1,5 +1,7 @@
 # Lambda23 Aqua
 
+English | [简体中文](README.zh.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [Español](README.es.md)
+
 I missed the old Mac OS X look — the Tiger-era Aqua interface, all pinstripes
 and crystal buttons — so I rebuilt it for Obsidian. Pure CSS, nothing
 bundled: no artwork, no fonts, no images, just gradients and shadows doing

@@ -1,0 +1,11 @@
+name: Feature request
+description: Something Tiger had that this theme misses
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+      description: The closer to how Mac OS X actually did it, the better.
+    validations:
+      required: true
