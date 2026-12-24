@@ -73,8 +73,9 @@ Without Style Settings the defaults are complete; you don't need it.
 
 ## Install
 
-Once it's in the community directory: **Settings → Appearance → Themes →
-Manage**, search for **Lambda23 Aqua**, install and use.
+From the community directory: **Settings → Appearance → Themes → Manage**,
+search for **Lambda23 Aqua**, install and use. Listing:
+https://community.obsidian.md/themes/lambda23-aqua
 
 Manual install works too: copy `manifest.json` and `theme.css` into
 `<your-vault>/.obsidian/themes/Lambda23 Aqua/`, then select **Lambda23 Aqua** under

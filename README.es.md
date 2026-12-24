@@ -43,7 +43,7 @@ Sin Style Settings los valores predeterminados están completos; no lo necesitas
 
 ## Instalación
 
-Cuando esté en el directorio de la comunidad: **Ajustes → Apariencia → Temas → Gestionar**, busca **Lambda23 Aqua**, instálalo y úsalo.
+Ya está en el directorio de la comunidad: **Ajustes → Apariencia → Temas → Gestionar**, busca **Lambda23 Aqua**, instálalo y úsalo. Ficha: https://community.obsidian.md/themes/lambda23-aqua
 
 La instalación manual también funciona: copia `manifest.json` y `theme.css` en
 `<tu-vault>/.obsidian/themes/Lambda23 Aqua/` y luego selecciona **Lambda23 Aqua** en **Ajustes → Apariencia → Temas**.

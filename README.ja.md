@@ -43,7 +43,7 @@ Style Settings がなくてもデフォルトで完成しています。必須�
 
 ## インストール
 
-コミュニティディレクトリに載ったら、**設定 → 外観 → テーマ → 管理**で **Lambda23 Aqua** を検索してインストールし、適用してください。
+コミュニティディレクトリに公開中です。**設定 → 外観 → テーマ → 管理**で **Lambda23 Aqua** を検索してインストールし、適用してください。掲載ページ：https://community.obsidian.md/themes/lambda23-aqua
 
 手動でも構いません。`manifest.json` と `theme.css` を
 `<あなたのVault>/.obsidian/themes/Lambda23 Aqua/` にコピーし、**設定 → 外観 → テーマ**で **Lambda23 Aqua** を選んでください。

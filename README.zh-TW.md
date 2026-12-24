@@ -43,7 +43,7 @@
 
 ## 安裝
 
-上架社群目錄後：**設定 → 外觀 → 主題 → 管理**，搜 **Lambda23 Aqua** 安裝啟用。
+社群目錄已上架：**設定 → 外觀 → 主題 → 管理**，搜 **Lambda23 Aqua** 安裝啟用。條目頁：https://community.obsidian.md/themes/lambda23-aqua
 
 也可以手動：把 `manifest.json` 和 `theme.css` 放進
 `<你的庫>/.obsidian/themes/Lambda23 Aqua/`，再到**設定 → 外觀 → 主題**裡選 **Lambda23 Aqua**。
