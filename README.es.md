@@ -4,7 +4,7 @@
 
 Echaba de menos el aspecto del viejo Mac OS X: la interfaz Aqua de la era Tiger, todo rayas finas y botones de cristal. Así que la reconstruí para Obsidian. CSS puro, sin nada incluido: ni gráficos, ni fuentes, ni imágenes, solo degradados y sombras haciendo el trabajo como en 2005.
 
-![Aqua en modo claro](screenshots/aqua-desktop-light-reading.png)
+![Aqua en modo claro](screenshots/main.png)
 
 Esto no es Tahoe ni Liquid Glass, ni tampoco el amarillo de Apple Notes: es 2005, Tiger, la era del cristal.
 

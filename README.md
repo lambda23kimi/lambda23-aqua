@@ -7,7 +7,7 @@ and crystal buttons — so I rebuilt it for Obsidian. Pure CSS, nothing
 bundled: no artwork, no fonts, no images, just gradients and shadows doing
 the work the way they did in 2005.
 
-![Aqua in light mode](screenshots/aqua-desktop-light-reading.png)
+![Aqua in light mode](screenshots/main.png)
 
 This isn't Tahoe or Liquid Glass, and it isn't Apple Notes yellow either —
 it's 2005, Tiger, the crystal era.

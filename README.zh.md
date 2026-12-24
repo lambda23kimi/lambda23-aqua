@@ -4,7 +4,7 @@
 
 我有点怀念老 Mac OS X 的样子——Tiger 时代的 Aqua 界面，细条纹加水晶按钮——所以把它在 Obsidian 里重做了一遍。纯 CSS，什么都不打包：没有素材、没有字体、没有图片，全靠渐变和阴影，像 2005 年那样。
 
-![Aqua 明亮模式](screenshots/aqua-desktop-light-reading.png)
+![Aqua 明亮模式](screenshots/main.png)
 
 这不是 Tahoe 或 Liquid Glass，也不是 Apple Notes 的黄——这是 2005 年的 Tiger，水晶时代。
 

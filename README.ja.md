@@ -4,7 +4,7 @@
 
 昔の Mac OS X の見た目が恋しくなりました。Tiger 時代の Aqua、細いピンストライプとクリスタルのボタンです。それで Obsidian の中に作り直しました。純粋な CSS だけで、何も同梱していません。素材もフォントも画像もなく、グラデーションと影だけで、2005 年当時のやり方です。
 
-![ライトモードの Aqua](screenshots/aqua-desktop-light-reading.png)
+![ライトモードの Aqua](screenshots/main.png)
 
 これは Tahoe でも Liquid Glass でも、Apple Notes の黄色でもありません。2005 年、Tiger、クリスタルの時代です。
 
