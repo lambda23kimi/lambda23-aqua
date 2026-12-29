@@ -19,7 +19,7 @@ La idea que tuve presente mientras lo hacía: un tema debe sentirse nativo y no 
 - **Barra lateral como la lista de fuentes del Finder** — gris azulado pálido, barra de selección azul brillante, iconos de carpeta Aqua en el explorador de archivos y una lista jerárquica sencilla en el panel de etiquetas, con etiquetas anidadas sangradas con línea guía y los conteos tranquilos a la derecha
 - **Campos de búsqueda en cápsula** y huecos de entrada hundidos, como siempre fueron los campos de Aqua
 - **Apariencia Graphite**, la misma elección Blue o Graphite que Mac OS X ofrecía en Preferencias del Sistema: tiñe todo, selección, barras de desplazamiento, etiquetas y demás, no solo el color de acento
-- **Un modo oscuro** que el Aqua clásico nunca tuvo: ventanas de grafito, controles de cristal legibles. Es una interpretación, e intenté que se sintiera como la que Apple habría lanzado
+- **Un modo oscuro** que el Aqua clásico nunca tuvo: ventanas de grafito, controles de cristal legibles. Es una interpretación, e intenté que se sintiera como la que Apple habría lanzado. Mantengo las capas bien separadas —página, barra lateral, bordes— para que se lea bien, y los bloques de código (huecos fríos) nunca se confunden con las citas (papel cálido); en las tablas anchas, una sombra en el borde avisa de que hay más para desplazar
 
 Cada superficie está cuidada, no solo el editor: encabezados, enlaces, etiquetas, tareas, callouts de todo tipo, citas, tablas con rayas como la vista de lista del Finder, bloques de código y colores de sintaxis, propiedades en un hueco tranquilo, Canvas, Bases, grafo, ajustes, menús, avisos — y la interfaz móvil, con controles de cristal de tamaño táctil y cajones tipo lista de fuentes.
 

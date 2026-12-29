@@ -287,11 +287,15 @@ body.aqua-font-system {
   --h4-color: #383838; --h5-color: #444444; --h6-color: #555555;
   --bold-color: #111111;
   --italic-color: #333333;
-  --blockquote-color: #444444;
-  --blockquote-border-color: #b9c9dd;
+  --blockquote-color: #4a4030;
+  --blockquote-border-color: #bfa06a;
+  /* Quote = warm paper, code = cool blue well: the two blocks must
+     never read as the same grey box (1.1.1). */
+  --aqua-quote-background: #faf2de;
+  --aqua-table-edge-shadow: rgba(0, 0, 0, 0.20);
   --hr-color: #cccccc;
 
-  --code-background: #f4f6f9;
+  --code-background: #e8eff8;
   --code-border-color: color-mix(in srgb, var(--background-modifier-border) 78%, var(--aqua-accent));
   --code-inline-border-color: color-mix(in srgb, var(--background-modifier-border) 82%, var(--aqua-accent));
   --code-normal: #243447;
@@ -405,60 +409,60 @@ body.aqua-font-system {
    Classic Aqua had no dark mode; this is a graphite-window
    interpretation that keeps the crystal controls readable. */
 .theme-dark {
-  --aqua-stripe-a: #3a3a3e;
-  --aqua-stripe-b: #323236;
+  --aqua-stripe-a: #414149;
+  --aqua-stripe-b: #33333a;
   --aqua-chrome: repeating-linear-gradient(
     to bottom, var(--aqua-stripe-a) 0, var(--aqua-stripe-a) 1px,
     var(--aqua-stripe-b) 1px, var(--aqua-stripe-b) 2px);
   --aqua-button-face: linear-gradient(to bottom,
-    #5c5c61 0%, #4c4c51 45%, #3c3c41 50%, #4a4a4f 100%);
+    #64646c 0%, #52525a 45%, #404047 50%, #505058 100%);
   --aqua-button-face-hover: linear-gradient(to bottom,
-    #66666c 0%, #55555b 45%, #45454b 50%, #53535a 100%);
+    #707078 0%, #5e5e66 45%, #4c4c54 50%, #5c5c64 100%);
   --aqua-button-face-active: linear-gradient(to bottom,
     #3a3a3f 0%, #2e2e33 50%, #38383e 100%);
   --aqua-selection-soft: #2c4a73;
   --aqua-inset-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5);
   --aqua-window-shadow: 0 12px 40px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
-  --aqua-highlight: rgba(255, 255, 255, 0.14);
-  --aqua-highlight-strong: rgba(255, 255, 255, 0.22);
+  --aqua-highlight: rgba(255, 255, 255, 0.18);
+  --aqua-highlight-strong: rgba(255, 255, 255, 0.28);
 
-  --color-base-00: #1e1e20;
-  --color-base-05: #232326;
-  --color-base-10: #28282c;
-  --color-base-20: #303035;
-  --color-base-25: #38383e;
-  --color-base-30: #44444b;
-  --color-base-35: #52525b;
-  --color-base-40: #686872;
-  --color-base-50: #8a8a94;
-  --color-base-60: #a8a8b2;
-  --color-base-70: #c8c8d0;
-  --color-base-100: #f2f2f4;
+  --color-base-00: #17171a;
+  --color-base-05: #1c1c1f;
+  --color-base-10: #222226;
+  --color-base-20: #2a2a2f;
+  --color-base-25: #33333a;
+  --color-base-30: #41414a;
+  --color-base-35: #51515c;
+  --color-base-40: #6a6a76;
+  --color-base-50: #8f8f9a;
+  --color-base-60: #b0b0ba;
+  --color-base-70: #d0d0d8;
+  --color-base-100: #f7f7f9;
 
   --color-accent-hsl: 212, 80%, 62%;
   --color-accent: #4a97ef;
   --color-accent-1: #4a97ef;
   --color-accent-2: #7db8f5;
 
-  --background-primary: #26262a;
-  --background-primary-alt: #2c2c30;
-  --background-secondary: #2e333b;
-  --background-secondary-alt: #353b45;
-  --background-modifier-border: #4a4a52;
-  --background-modifier-border-hover: #5e5e68;
+  --background-primary: #202024;
+  --background-primary-alt: #28282e;
+  --background-secondary: #30363f;
+  --background-secondary-alt: #3b424e;
+  --background-modifier-border: #565660;
+  --background-modifier-border-hover: #70707c;
   --background-modifier-border-focus: #4a97ef;
-  --background-modifier-form-field: #1e1e20;
-  --background-modifier-hover: rgba(109, 179, 247, 0.14);
-  --background-modifier-active-hover: rgba(109, 179, 247, 0.22);
+  --background-modifier-form-field: #17171a;
+  --background-modifier-hover: rgba(109, 179, 247, 0.16);
+  --background-modifier-active-hover: rgba(109, 179, 247, 0.26);
   --background-modifier-message: #111111;
   --background-modifier-error: #e06c5c;
   --background-modifier-error-hover: #c0392b;
   --background-modifier-success: #57a85c;
-  --background-modifier-cover: rgba(30, 30, 32, 0.75);
+  --background-modifier-cover: rgba(18, 18, 21, 0.78);
 
-  --text-normal: #ececf0;
-  --text-muted: #b8b8c0;
-  --text-faint: #8a8a94;
+  --text-normal: #f2f2f5;
+  --text-muted: #c4c4cc;
+  --text-faint: #9c9ca6;
   --text-on-accent: #ffffff;
   --text-on-accent-inverted: #1a1a1a;
   --text-accent: #7db8f5;
@@ -470,8 +474,8 @@ body.aqua-font-system {
   --text-warning: #ffb84d;
   --text-success: #7ed491;
 
-  --interactive-normal: #3c3c41;
-  --interactive-hover: #4a4a51;
+  --interactive-normal: #43434b;
+  --interactive-hover: #53535d;
   --interactive-accent: #2f7de9;
   --interactive-accent-hover: #4a97ef;
   --interactive-accent-hsl: 212, 80%, 55%;
@@ -485,16 +489,18 @@ body.aqua-font-system {
   --link-unresolved-color: #d8b078;
   --link-unresolved-opacity: 0.9;
 
-  --h1-color: #f6f6f8; --h2-color: #f0f0f3; --h3-color: #e8e8ec;
-  --h4-color: #dedee4; --h5-color: #d2d2da; --h6-color: #bcbcc6;
+  --h1-color: #fafafc; --h2-color: #f4f4f7; --h3-color: #ececf0;
+  --h4-color: #e2e2e8; --h5-color: #d6d6de; --h6-color: #c2c2cc;
   --bold-color: #ffffff;
   --italic-color: #dcdce2;
-  --blockquote-color: #c8c8d0;
-  --blockquote-border-color: #4a5a6e;
-  --hr-color: #4a4a52;
+  --blockquote-color: #e9e0ca;
+  --blockquote-border-color: #a68b52;
+  --aqua-quote-background: #353024;
+  --aqua-table-edge-shadow: rgba(0, 0, 0, 0.55);
+  --hr-color: #565660;
 
-  --aqua-desk: #131315;
-  --code-background: #1e2126;
+  --aqua-desk: #101013;
+  --code-background: #151a21;
   --code-border-color: color-mix(in srgb, var(--background-modifier-border) 78%, var(--aqua-accent));
   --code-inline-border-color: color-mix(in srgb, var(--background-modifier-border) 82%, var(--aqua-accent));
   --code-normal: #d6e4f5;
@@ -510,66 +516,66 @@ body.aqua-font-system {
   --code-value: #ffb84d;
 
   --tag-background: #2c4a73;
-  --tag-background-hover: #35598c;
+  --tag-background-hover: #38609a;
   --tag-color: #cfe9ff;
   --tag-color-hover: #ffffff;
-  --tag-border-color: #4a6a94;
+  --tag-border-color: #55749e;
 
   --checkbox-color: #2f7de9;
   --checkbox-color-hover: #4a97ef;
-  --checkbox-border-color: #686872;
-  --checkbox-border-color-hover: #8a8a94;
+  --checkbox-border-color: #767682;
+  --checkbox-border-color-hover: #9c9ca6;
   --checkbox-marker-color: #ffffff;
   --checklist-done-color: #8a8a94;
 
-  --table-background: #26262a;
-  --table-header-background: linear-gradient(to bottom, #4c4c51, #38383e);
-  --table-header-color: #f2f2f4;
-  --table-border-color: #4a4a52;
-  --table-row-alt-background: #2c3138;
+  --table-background: #202024;
+  --table-header-background: linear-gradient(to bottom, #54545c, #3a3a42);
+  --table-header-color: #f7f7f9;
+  --table-border-color: #565660;
+  --table-row-alt-background: #2b3038;
   --table-row-background-hover: #2c4a73;
   --table-selection: #2c4a73;
 
   --input-shadow: var(--aqua-inset-shadow);
   --input-shadow-hover: var(--aqua-inset-shadow);
 
-  --tab-background-active: #26262a;
+  --tab-background-active: #202024;
   --tab-inner-background-hover: transparent;
-  --tab-text-color: #b8b8c0;
+  --tab-text-color: #c4c4cc;
   --tab-text-color-active: #ffffff;
-  --tab-text-color-focused: #b8b8c0;
+  --tab-text-color-focused: #c4c4cc;
   --tab-text-color-focused-active: #ffffff;
-  --tab-divider-color: #4a4a52;
-  --tab-outline-color: #4a4a52;
+  --tab-divider-color: #565660;
+  --tab-outline-color: #565660;
   --tab-container-background: var(--aqua-stripe-b);
 
   --titlebar-background: var(--aqua-stripe-b);
   --titlebar-background-focused: var(--aqua-stripe-b);
-  --titlebar-text-color: #c8c8d0;
+  --titlebar-text-color: #d2d2da;
   --titlebar-text-color-focused: #ffffff;
 
   --ribbon-background: var(--aqua-stripe-b);
   --ribbon-background-collapsed: var(--aqua-stripe-b);
-  --icon-color: #b8b8c0;
+  --icon-color: #c4c4cc;
   --icon-color-hover: #ffffff;
   --icon-color-active: #7db8f5;
   --icon-color-focused: #ffffff;
 
   --status-bar-background: var(--aqua-stripe-b);
-  --status-bar-text-color: #c8c8d0;
-  --status-bar-border-color: #4a4a52;
+  --status-bar-text-color: #d2d2da;
+  --status-bar-border-color: #565660;
 
-  --nav-item-color: #ececf0;
+  --nav-item-color: #f2f2f5;
   --nav-item-color-hover: #ffffff;
   --nav-item-color-active: #ffffff;
   --nav-item-color-selected: #ffffff;
   --nav-item-background-hover: rgba(109, 179, 247, 0.16);
   --nav-item-background-active: #2f6fd0;
   --nav-item-background-selected: #2f6fd0;
-  --nav-heading-color: #9aa8b8;
-  --nav-collapse-icon-color: #8a97a8;
+  --nav-heading-color: #a8b4c2;
+  --nav-collapse-icon-color: #9aa8b8;
 
-  --graph-line: #4a5566;
+  --graph-line: #556274;
   --graph-node: #a8b6c6;
   --graph-node-unresolved: #d8b078;
   --graph-node-focused: #4a97ef;
@@ -577,28 +583,28 @@ body.aqua-font-system {
   --graph-node-attachment: #ffb84d;
   --graph-text: #dcdce2;
 
-  --canvas-background: #222226;
-  --canvas-dot-pattern: #3c3c44;
-  --canvas-card-label-color: #9a9aa4;
+  --canvas-background: #19191d;
+  --canvas-dot-pattern: #464650;
+  --canvas-card-label-color: #a6a6b0;
 
-  --metadata-label-text-color: #9aa8b8;
-  --metadata-input-text-color: #ececf0;
-  --metadata-divider-color: #44444b;
+  --metadata-label-text-color: #a8b4c2;
+  --metadata-input-text-color: #f2f2f5;
+  --metadata-divider-color: #4c4c56;
   --metadata-property-background-hover: rgba(109, 179, 247, 0.12);
   --metadata-property-background-active: #2c4a73;
 
-  --prompt-border-color: #5e5e68;
-  --modal-background: #323236;
-  --modal-border-color: #5e5e68;
-  --menu-background: rgba(48, 48, 52, 0.97);
-  --menu-border-color: #5e5e68;
+  --prompt-border-color: #70707c;
+  --modal-background: #36363d;
+  --modal-border-color: #70707c;
+  --menu-background: rgba(54, 54, 61, 0.97);
+  --menu-border-color: #70707c;
   --menu-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
 
   --scrollbar-bg: transparent;
   --scrollbar-thumb-bg: #4a7ab5;
   --scrollbar-active-thumb-bg: #6db3f7;
 
-  --divider-color: #4a4a52;
+  --divider-color: #565660;
   --divider-color-hover: #4a97ef;
   --shadow-s: 0 1px 4px rgba(0, 0, 0, 0.4);
   --shadow-l: var(--aqua-window-shadow);
@@ -1011,8 +1017,8 @@ a.tag:hover { background: var(--tag-background-hover); }
    elements with no first/last marker, so per-line radius scallops the right
    edge — square there, rounded only in reading view. */
 .markdown-preview-view blockquote, .HyperMD-quote {
-  border-left: 3px solid var(--blockquote-border-color);
-  background: var(--background-primary-alt);
+  border-left: 4px solid var(--blockquote-border-color);
+  background: var(--aqua-quote-background);
   border-radius: 0 var(--aqua-radius-m) var(--aqua-radius-m) 0;
   color: var(--blockquote-color);
   padding: 6px 14px;
@@ -1359,13 +1365,15 @@ body.aqua-graphite {
   --nav-item-background-hover: rgba(90, 106, 122, 0.12);
   --tag-background: #e2e8ee; --tag-background-hover: #d2dbe3;
   --tag-border-color: #b3c0cc; --table-row-alt-background: #eef1f4;
-  --blockquote-border-color: #b9c4cf;
+  --blockquote-border-color: #b3aa98;
+  --aqua-quote-background: #f1eee6;
 }
 body.aqua-graphite.theme-dark {
   --tag-background: #3d4652; --tag-background-hover: #4a5563;
   --tag-border-color: #5a6a7a; --table-row-alt-background: #2c3138;
-  --aqua-desk: #101012;
-  --blockquote-border-color: #4a5563;
+  --aqua-desk: #0d0d0f;
+  --blockquote-border-color: #7d7668;
+  --aqua-quote-background: #302e2a;
 }
 body.aqua-graphite input[type="range"]::-webkit-slider-thumb {
   background: radial-gradient(circle at 35% 28%, #ffffff, #e8edf1 45%, #b3c0cc 80%, #8b99a8);
@@ -1801,19 +1809,19 @@ body {
   /* Code well: a milled text-field, scaled up. Gloss lives in the
      top 26px; the body of the well is a quiet blue-grey gradient. */
   --aqua-code-well: linear-gradient(to bottom, rgba(255,255,255,0.75), rgba(255,255,255,0) 26px),
-    linear-gradient(to bottom, #fcfdff, #edf2f8);
+    linear-gradient(to bottom, #fcfdff, #e3ecf7);
   --aqua-code-well-shadow: inset 0 2px 5px rgba(28, 58, 105, 0.13),
     inset 0 -1px 0 rgba(255,255,255,0.85), 0 1px 0 rgba(255,255,255,0.7);
-  --aqua-code-well-flat: #f2f5fa;
+  --aqua-code-well-flat: #e8eff8;
   --aqua-code-border: color-mix(in srgb, var(--background-modifier-border) 78%, var(--aqua-accent));
   --aqua-etched: inset 0 1px 0 var(--aqua-highlight);
 }
 .theme-dark {
   --aqua-code-well: linear-gradient(to bottom, rgba(255,255,255,0.07), rgba(255,255,255,0) 26px),
-    linear-gradient(to bottom, #22262d, #1b1e24);
+    linear-gradient(to bottom, #1d242f, #141920);
   --aqua-code-well-shadow: inset 0 2px 5px rgba(0,0,0,0.45),
     inset 0 -1px 0 rgba(255,255,255,0.06);
-  --aqua-code-well-flat: #1f2329;
+  --aqua-code-well-flat: #181e27;
 }
 /* Chinese body text breathes at 1.62; headings sit closer to what
    follows than to what precedes (the ladder reads as sections). */
@@ -1917,10 +1925,12 @@ input[type="checkbox"]:focus-visible, input[type="radio"]:focus-visible {
 li[data-task="-"] { color: var(--text-faint); text-decoration: line-through; }
 
 /* ---------- Quote & rule: etched, tint-aware ---------- */
-/* Translucent well so a quote inside a callout takes the callout's
-   hue instead of punching a white bar through it. */
+/* Warm paper at 88% so a quote inside a callout still takes a little
+   of the callout's hue, while staying unmistakably not-code: flat and
+   warm against the code block's cool, inset well. */
 .markdown-preview-view blockquote, .cm-s-obsidian .HyperMD-quote {
-  background: color-mix(in srgb, var(--background-primary-alt) 62%, transparent);
+  background: color-mix(in srgb, var(--aqua-quote-background) 88%, transparent);
+  box-shadow: inset 0 1px 0 var(--aqua-highlight);
 }
 .markdown-preview-view blockquote { padding: 8px 16px; }
 .markdown-preview-view blockquote p { margin-block: 0.4em; }
@@ -2888,4 +2898,128 @@ body.aqua-graphite .modal.mod-settings .vertical-tab-nav-item-icon {
 body.is-mobile .metadata-content {
   background: transparent;
   border-radius: var(--aqua-radius-panel);
+}
+
+/* ============================================================
+   1.1.1 — mobile drawer safe area, table edge shadows
+   (Dark contrast and code/quote separation live in the token
+   blocks above: wider Graphite steps, warm quote paper against
+   the cool code well.)
+   ============================================================ */
+
+/* ---------- Mobile drawer: spacing on the safe area ----------
+   The drawer header used to sit flush on env(safe-area-inset-top)
+   with no breathing room under the notch, and the file list kept
+   the desktop 4px/6px padding while its rows are touch-sized.
+   One rhythm now: safe-area + --size-4-2 on top, --size-4-3
+   inline, safe-area + --size-4-3 at the foot of the list. */
+body.is-mobile .workspace-drawer-header {
+  padding-top: calc(env(safe-area-inset-top, 0px) + var(--size-4-2));
+  padding-inline: var(--size-4-3);
+  padding-bottom: var(--size-4-2);
+}
+body.is-mobile .workspace-drawer-ribbon {
+  padding-top: calc(env(safe-area-inset-top, 0px) + var(--size-4-2));
+  padding-inline: var(--size-4-1);
+}
+body.is-mobile .workspace-drawer .nav-header {
+  padding: var(--size-4-2) var(--size-4-3);
+}
+body.is-mobile .workspace-drawer .nav-files-container {
+  padding: var(--size-4-2) var(--size-4-2)
+    calc(env(safe-area-inset-bottom, 0px) + var(--size-4-3));
+}
+body.is-mobile .workspace-drawer .tree-item-self {
+  margin-inline: var(--size-4-1);
+}
+body.is-mobile .workspace-drawer .workspace-sidedock-vault-profile {
+  padding: var(--size-4-2) var(--size-4-3)
+    calc(env(safe-area-inset-bottom, 0px) + var(--size-4-2));
+}
+
+/* ---------- Tables: edge shadows say "this scrolls" ----------
+   Reading view: .el-table is the overflow container. It becomes a
+   one-cell grid stack (table + two sticky edge gradients in the
+   same cell), so the shadows pin to the scrollport edges above
+   the opaque zebra cells — a container background would hide
+   under them. Scroll-driven animations fade each shadow out at
+   its own end of the scroll; without support both rest at half
+   strength. No JS, no broad selectors.
+   Editor: .cm-table-widget keeps the app's own overflow (its
+   drag handles live in the widget gutter — do not clip it), so
+   it gets the classic local/scroll cover-gradient shadows on
+   the container background instead. */
+.markdown-rendered .el-table {
+  display: grid;
+  grid-template-columns: max-content;
+  grid-template-areas: "aqua-table";
+  justify-content: start;
+  overflow-x: auto;
+  margin-block: 1em;
+  border-radius: var(--aqua-radius-panel);
+}
+.markdown-rendered .el-table > table {
+  grid-area: aqua-table;
+  justify-self: start;
+  margin-block: 0;
+}
+.markdown-rendered .el-table::before,
+.markdown-rendered .el-table::after {
+  content: "";
+  grid-area: aqua-table;
+  position: sticky;
+  z-index: 3;
+  width: 18px;
+  pointer-events: none;
+  opacity: 0.5;
+}
+.markdown-rendered .el-table::before {
+  justify-self: start;
+  left: 0;
+  border-radius: var(--aqua-radius-panel) 0 0 var(--aqua-radius-panel);
+  background: linear-gradient(to right,
+    var(--aqua-table-edge-shadow), transparent);
+}
+.markdown-rendered .el-table::after {
+  justify-self: end;
+  right: 0;
+  border-radius: 0 var(--aqua-radius-panel) var(--aqua-radius-panel) 0;
+  background: linear-gradient(to left,
+    var(--aqua-table-edge-shadow), transparent);
+}
+@keyframes aqua-table-edge-left {
+  0% { opacity: 0; }
+  8%, 100% { opacity: 1; }
+}
+@keyframes aqua-table-edge-right {
+  0%, 92% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@supports (animation-timeline: scroll()) {
+  .markdown-rendered .el-table::before {
+    animation: aqua-table-edge-left linear both;
+    animation-timeline: scroll(nearest inline);
+  }
+  .markdown-rendered .el-table::after {
+    animation: aqua-table-edge-right linear both;
+    animation-timeline: scroll(nearest inline);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .markdown-rendered .el-table::before,
+  .markdown-rendered .el-table::after {
+    animation: none;
+  }
+}
+.cm-table-widget {
+  background:
+    linear-gradient(to right, var(--background-primary) 30%, transparent),
+    linear-gradient(to right, transparent, var(--background-primary) 70%) 100% 0,
+    radial-gradient(farthest-side at 0 50%,
+      var(--aqua-table-edge-shadow), transparent),
+    radial-gradient(farthest-side at 100% 50%,
+      var(--aqua-table-edge-shadow), transparent) 100% 0;
+  background-repeat: no-repeat;
+  background-size: 32px 100%, 32px 100%, 16px 100%, 16px 100%;
+  background-attachment: local, local, scroll, scroll;
 }

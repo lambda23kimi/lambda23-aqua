@@ -39,7 +39,10 @@ type, and nothing competing with your text.
   scrollbars, tags and all, not just the accent colour
 - **A dark mode** classic Aqua never had: graphite windows, crystal
   controls kept readable. It's an interpretation, and I tried to make it
-  feel like the one Apple would have shipped
+  feel like the one Apple would have shipped. I keep the layers pulled
+  apart — page, sidebar, borders — so it stays readable, and code blocks
+  (cool inset wells) never blur into blockquotes (warm paper); wide
+  tables fade a shadow in at the edge when there's more to scroll to
 
 Every surface is styled, not just the editor: headings, links, tags,
 tasks, callouts (all types), blockquotes, tables with Finder list-view
